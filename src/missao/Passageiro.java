@@ -28,4 +28,8 @@ public class Passageiro {
     public int getY() {
         return y;
     }
+
+    public int getPontuacao() {
+        return 10;
+    }
 }
