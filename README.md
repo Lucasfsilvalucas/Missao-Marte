@@ -1,3 +1,21 @@
+Aluno: Lucas Fidelis da Silva
+Matricula: 2422728
+Intruções: ## Como compilar e executar
+
+### Requisitos
+
+- Java JDK 17 ou superior
+- Terminal, Prompt de Comando ou PowerShell
+
+### Compilação
+
+Na raiz do projeto, compile os arquivos Java com:
+
+```bash
+javac -d bin src/missao/*.java
+java -cp bin missao.Main
+
+
 Missão Marte — Exemplo OO (console)
 =====================================
 
